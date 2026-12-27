@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e0e3eb;
+  padding: 16px;
+}
+
+.calculator {
+  position: relative;
+  max-width: 320px;
+  width: 100%;
+  border-radius: 16px;
+  padding: 14px 18px 20px;
+  background: #fff;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.calculator__display {
+  height: 120px;
+  width: 100%;
+  padding: 8px 4px 12px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+  gap: 4px;
+  text-align: right;
+  color: #000e1a;
+  pointer-events: none;
+  overflow-wrap: anywhere;
+}
+
+.calculator__display h5 {
+  font-size: 14px;
+  font-weight: 400;
+  color: #6c757d;
+  min-height: 20px;
+}
+
+.calculator__display p {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: #000e1a;
+}
+
+.calculator__key {
+  display: grid;
+  grid-gap: 10px;
+  grid-template-columns: repeat(4, minmax(0, 1fr))
+}
+
+.calculator__key button {
+  min-height: 52px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  background-color: #eee;
+  color: #000e1a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, transform 0.08s ease;
+}
+
+.calculator__key button:hover {
+  background-color: #e2e5ec;
+}
+
+.calculator__key button:active {
+  transform: scale(0.96);
+}
+
+.calculator__key button.--operator {
+  color: #2f9fff;
+  background-color: #eaf4ff;
+}
+
+.calculator__key button.--operator:hover {
+  background-color: #d8ebff;
+}
+
+.calculator__key button[data-action='clear'] {
+  color: #e03131;
+  background-color: #ffe8e8;
+}
+
+.calculator__key button.calculate {
+  grid-area: 4 / 4 / span 2 / span 1;
+  background-color: #2f9fff;
+  color: #fff;
+  font-size: 24px;
+}
+
+.calculator__key button.calculate:hover {
+  background-color: #1c8cf0;
+}
+
+.calculator__key .material-symbols-outlined {
+  font-size: 22px;
+  line-height: 1;
+}
